@@ -1,38 +1,26 @@
 plugins {
-    id "com.android.application"
-    id "kotlin-android"
-    id "dev.flutter.flutter-gradle-plugin"
+    id 'com.android.application'
 }
 
 android {
-    namespace = "com.example.uran"
-    compileSdk = 36
-    ndkVersion = flutter.ndkVersion
-
-    compileOptions {
-        sourceCompatibility = JavaVersion.VERSION_17
-        targetCompatibility = JavaVersion.VERSION_17
-    }
-
-    kotlinOptions {
-        jvmTarget = "17"
-    }
+    namespace 'com.alpha.prank'
+    compileSdk 34
 
     defaultConfig {
-        applicationId = "com.example.uran"
-        minSdk = 21
-        targetSdk = 24
-        versionCode = 1
-        versionName = "1.0"
+        applicationId "com.alpha.prank"
+        minSdk 21
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
     }
 
     buildTypes {
         release {
-            signingConfig = signingConfigs.debug
+            minifyEnabled false
         }
     }
-}
-
-flutter {
-    source = "../.."
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
 }
